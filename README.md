@@ -19,7 +19,9 @@ Rabeeb is an end-to-end e-learning application designed for both desktop/web bro
 
 | Web — Course Catalog | Web — Video Player & Quiz |
 | :---: | :---: |
-| ![Web Catalog](docs/screenshots/web-catalog.png) | ![Web Player](docs/screenshots/web-player.png) |
+| ![Web Catalog](<img width="2812" height="1548" alt="Screenshot 2026-12-09 221034" src="https://github.com/user-attachments/assets/5d69249d-ae40-4cea-b8d3-b637afec6003" />
+) | ![Web Player](<img width="2880" height="1800" alt="Screenshot 2026-12-09 221051" src="https://github.com/user-attachments/assets/0aa1d0f8-1ef9-4bde-8132-a996c901a0b8" />
+) |
 
 | Mobile — Courses & Offline | Mobile — Downloads & Notifications |
 | :---: | :---: |
