@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Rabeeb",
+    "slug": "rabeeb-elearning-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#005A71"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
