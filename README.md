@@ -24,7 +24,7 @@ Rabeeb is an end-to-end e-learning application designed for both desktop/web bro
 
 | Mobile — Courses & Offline | Mobile — Downloads & Notifications |
 | :---: | :---: |
-| ![Mobile Courses] | ![Mobile Downloads](docs/screenshots/mobile-downloads.png) |
+| <img src="https://github.com/user-attachments/assets/a6cb7dbb-87c6-4df3-bb4e-41811165ee0c" width="220" alt="Mobile Courses" /> <img src="https://github.com/user-attachments/assets/f6986108-db6b-4d0a-bb6d-3427e937846f" width="220" alt="Mobile Video Player" /> | <img src="https://github.com/user-attachments/assets/e16fc434-0ebd-4f00-aceb-72108354df5b" width="220" alt="Mobile Profile and Downloads" /> <img src="https://github.com/user-attachments/assets/8f04d518-7ef2-4be3-95b8-4b04886bf353" width="220" alt="Mobile Notifications" /> |
 
 ---
 
