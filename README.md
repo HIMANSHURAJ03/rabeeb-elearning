@@ -19,11 +19,8 @@ Rabeeb is an end-to-end e-learning application designed for both desktop/web bro
 
 | Web — Course Catalog | Web — Video Player & Quiz |
 | :---: | :---: |
-| ![Web Catalog](<img width="2812" height="1548" alt="Screenshot 2026-12-09 221034" src="https://github.com/user-attachments/assets/5d69249d-ae40-4cea-b8d3-b637afec6003" /><img width="2880" height="1800" alt="Screenshot 2026-12-09 221051" src="https://github.com/user-attachments/assets/0aa1d0f8-1ef9-4bde-8132-a996c901a0b8" />
-) | ![Web Player](<img width="2880" height="1800" alt="Screenshot 2026-12-09 221438" src="https://github.com/user-attachments/assets/4d759af3-199d-43b5-9d27-8a69d326160b" /><img width="2880" height="1800" alt="Screenshot 2026-12-09 221453" src="https://github.com/user-attachments/assets/7c9d4598-de44-4adb-8020-968e9bf3c336" />
-
-
-) |
+| <img src="https://github.com/user-attachments/assets/5d69249d-ae40-4cea-b8d3-b637afec6003" width="100%" alt="Web Course Catalog" /> | <img src="https://github.com/user-attachments/assets/4d759af3-199d-43b5-9d27-8a69d326160b" width="100%" alt="Web Video Player" /> |
+| <img src="https://github.com/user-attachments/assets/0aa1d0f8-1ef9-4bde-8132-a996c901a0b8" width="100%" alt="Web Course Catalog Details" /> | <img src="https://github.com/user-attachments/assets/7c9d4598-de44-4adb-8020-968e9bf3c336" width="100%" alt="Web Quiz Interface" /> |
 
 | Mobile — Courses & Offline | Mobile — Downloads & Notifications |
 | :---: | :---: |
